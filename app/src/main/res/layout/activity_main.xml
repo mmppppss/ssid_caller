@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:padding="8dp"
+	android:background="#FFFFFF">
+
+	<GridView
+		android:id="@+id/gridNumbers"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:numColumns="3"
+		android:verticalSpacing="8dp"
+		android:horizontalSpacing="8dp"
+		android:stretchMode="columnWidth"
+		android:gravity="center"/>
+
+	<Button
+		android:id="@+id/btnAdd"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="+ Agregar Número"
+		android:textSize="16sp"/>
+
+</LinearLayout>
+
